@@ -59,7 +59,7 @@ Students, educators and physics enthusiasts can run virtual experiments, collect
 ## 🌐 Live Demo
 
 You can access the app directly by clicking on the link:
-https://ezrayalley.github.io/Educational-Simulation-App/
+https://ezrayalley.github.io/Physics-Virtual-Lab/
 
 ---
 
