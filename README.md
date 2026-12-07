@@ -56,6 +56,12 @@ Students, educators and physics enthusiasts can run virtual experiments, collect
 | <img width="1596" height="880" alt="PVLabimg4" src="https://github.com/user-attachments/assets/a13156eb-544a-44fc-8b98-fbd593534cc7" />| <img width="1598" height="881" alt="Screenshot 2026-12-07 112247" src="https://github.com/user-attachments/assets/3ca61827-5196-4089-bec4-01deeeb03411" />|
 
 ---
+## 🌐 Live Demo
+
+You can access the app directly by clicking on the link:
+https://ezrayalley.github.io/Educational-Simulation-App/
+
+---
 
 ## 🎮 How to Use
 
