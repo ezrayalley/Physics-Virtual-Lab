@@ -44,6 +44,19 @@ Students, educators and physics enthusiasts can run virtual experiments, collect
 
 ---
 
+
+### 📸 Screenshots
+
+| Main menu | Experiment Simulation|
+|:---:|:---:|
+| <img width="1905" height="833" alt="PVLabimg2" src="https://github.com/user-attachments/assets/3ba2a0dc-a238-43e2-9d76-e73e9ac7c35c" />| <img width="1594" height="862" alt="PVLabimg3" src="https://github.com/user-attachments/assets/d0c69225-90d3-4c02-8b5e-fa5b7eb08f7f" />|
+
+| Experimental Results | Graph Analysis with AI Feedback |
+|:---:|:---:|
+| <img width="1596" height="880" alt="PVLabimg4" src="https://github.com/user-attachments/assets/a13156eb-544a-44fc-8b98-fbd593534cc7" />| <img width="1598" height="881" alt="Screenshot 2026-12-07 112247" src="https://github.com/user-attachments/assets/3ca61827-5196-4089-bec4-01deeeb03411" />|
+
+---
+
 ## 🎮 How to Use
 
 ### 🌐 Web version
