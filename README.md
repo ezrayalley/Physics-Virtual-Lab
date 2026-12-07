@@ -13,7 +13,7 @@ An AI-enhanced virtual physics laboratory built in **Unity**, with realistic exp
 ![WebGL](https://img.shields.io/badge/WebGL-Browser-990000?logo=webgl&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Google-Gemini%20API-4285F4?logo=google&logoColor=white)
 ![Manim](https://img.shields.io/badge/Manim-Animations-orange)
-![License](https://img.shields.io/badge/License-MIT-blue)
+![Level](https://img.shields.io/badge/Level-High%20School%20Science-orange)
 
 <img width="800" alt="Physics Virtual Lab preview" src="https://github.com/user-attachments/assets/3f41333a-4818-47e8-a1f0-c11882b57454" />
 
